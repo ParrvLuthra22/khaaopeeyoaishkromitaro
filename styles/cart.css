@@ -1,0 +1,7 @@
+.layout{display:grid;grid-template-columns:2fr 1fr;gap:20px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}
+.card .section{padding:16px;border-bottom:1px solid var(--border)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.item{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:12px;border:1px solid var(--border);border-radius:12px;background:#1D153A}
+@media (max-width:960px){.layout{grid-template-columns:1fr}}
+

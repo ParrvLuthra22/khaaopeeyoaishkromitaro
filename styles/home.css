@@ -1,0 +1,18 @@
+.hero{
+	min-height:64vh;display:grid;align-items:center;
+	background:
+		radial-gradient(900px 420px at 80% -10%, rgba(124,58,237,0.28), transparent 60%),
+		radial-gradient(700px 360px at 8% 10%, rgba(167,139,250,0.18), transparent 60%),
+		var(--bg);
+	padding:60px 0;
+}
+.hero h1{color:var(--ink);letter-spacing:-0.02em}
+.hero h1 .mark{background:linear-gradient(90deg,#A78BFA 0%, #7C3AED 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted)}
+.search{display:flex;gap:8px;align-items:center;background:var(--panel);border:1px solid var(--border);border-radius:999px;padding:8px;max-width:560px}
+.search input{background:transparent;border:none;outline:none;color:var(--ink);padding:12px 14px;flex:1}
+.meta{color:var(--muted);font-weight:700}
+.hero .input .btn { white-space: nowrap; }
+
+.categories { display:flex; gap:14px; overflow:auto; padding-bottom:6px; }
+.categories .chip { flex: 0 0 auto; }
